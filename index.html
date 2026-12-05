@@ -1,0 +1,1142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff8f5">
+<title>A Little Christmas for Cassie ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream:#fff8f5;
+  --pink:#f2b9c9;
+  --pink-dark:#c77f98;
+  --brown:#71534e;
+  --text:#574744;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  background:var(--cream);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
+}
+
+button { font-family:inherit; cursor:pointer; }
+
+section { padding:80px 20px; }
+
+.container {
+  max-width:680px;
+  margin:auto;
+}
+
+.eyebrow {
+  font-size:11px;
+  letter-spacing:4px;
+  color:var(--pink-dark);
+  margin-bottom:14px;
+  text-transform:uppercase;
+}
+
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(30px,7vw,43px);
+  font-weight:400;
+  margin-bottom:15px;
+}
+
+.section-description {
+  font-size:14px;
+  line-height:1.9;
+  color:#917b74;
+}
+
+.primary-btn {
+  padding:14px 27px;
+  background:var(--pink-dark);
+  color:white;
+  border:0;
+  border-radius:30px;
+  font-size:13px;
+  box-shadow:0 8px 20px #d79bad55;
+  transition:.3s;
+}
+
+.primary-btn:hover { transform:translateY(-3px); }
+
+/* HERO */
+
+.hero {
+  min-height:100svh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:35px 20px;
+  position:relative;
+  overflow:hidden;
+  background:radial-gradient(circle at 50% 40%,white,transparent 55%),#fff3f1;
+}
+
+.hero-content { position:relative; z-index:2; }
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(40px,10vw,67px);
+  line-height:1.2;
+  font-weight:400;
+  margin:20px 0;
+}
+
+.hero h1 span {
+  color:var(--pink-dark);
+  font-style:italic;
+}
+
+.hero-rose {
+  display:block;
+  font-size:75px;
+  margin:20px;
+  animation:float 3s ease-in-out infinite;
+}
+
+.hero-sub {
+  font-family:'Caveat',cursive;
+  font-size:24px;
+  color:#9b7773;
+  margin-bottom:25px;
+}
+
+@keyframes float {
+  50% { transform:translateY(-12px); }
+}
+
+/* GIFT */
+
+.gift-section {
+  text-align:center;
+  background:#fffdfb;
+}
+
+.gift-stage {
+  height:300px;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:25px auto;
+}
+
+.gift-box {
+  position:absolute;
+  bottom:40px;
+  width:155px;
+  height:110px;
+  background:linear-gradient(110deg,#c77f98,#e5a9bb,#bd708b);
+  border-radius:5px;
+  box-shadow:0 15px 25px #a56b7a35;
+}
+
+.gift-box:before {
+  content:"";
+  position:absolute;
+  left:65px;
+  width:25px;
+  height:100%;
+  background:#f5d5ac;
+}
+
+.gift-lid {
+  position:absolute;
+  bottom:145px;
+  width:175px;
+  height:25px;
+  background:#edb6c6;
+  border-radius:4px;
+  z-index:3;
+  transition:1s;
+}
+
+.gift-bow {
+  position:absolute;
+  bottom:158px;
+  z-index:4;
+  font-size:43px;
+  transition:1s;
+}
+
+.gift-roses {
+  position:absolute;
+  bottom:165px;
+  width:270px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  opacity:0;
+  transform:translateY(70px) scale(.5);
+  transition:1.5s;
+  z-index:2;
+}
+
+.gift-roses span { font-size:43px; }
+
+.gift-open .gift-roses {
+  opacity:1;
+  transform:translateY(-35px) scale(1);
+}
+
+.gift-open .gift-lid,
+.gift-open .gift-bow {
+  transform:translateY(-85px) rotate(-12deg);
+}
+
+.gift-hint {
+  font-family:'Caveat',cursive;
+  font-size:22px;
+  color:var(--pink-dark);
+  margin-bottom:18px;
+}
+
+/* STORY */
+
+.story-section {
+  background:#fff3f3;
+  text-align:center;
+}
+
+.timeline {
+  position:relative;
+  margin-top:45px;
+  text-align:left;
+}
+
+.timeline:before {
+  content:"";
+  position:absolute;
+  left:13px;
+  top:5px;
+  bottom:5px;
+  width:1px;
+  background:#e6b5c1;
+}
+
+.timeline-item {
+  position:relative;
+  padding:0 0 35px 43px;
+}
+
+.timeline-item:before {
+  content:"♡";
+  position:absolute;
+  left:0;
+  top:-5px;
+  width:27px;
+  height:27px;
+  background:#fff3f3;
+  color:var(--pink-dark);
+  font-size:19px;
+  text-align:center;
+}
+
+.timeline-date {
+  font-size:11px;
+  letter-spacing:2px;
+  color:var(--pink-dark);
+  margin-bottom:7px;
+}
+
+.timeline-item h3 {
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+  font-weight:400;
+  margin-bottom:7px;
+}
+
+.timeline-item p {
+  font-size:13px;
+  line-height:1.8;
+  color:#8b7772;
+}
+
+/* LETTER */
+
+.letter-section {
+  background:#fffdfb;
+  text-align:center;
+}
+
+.letter-paper {
+  margin:30px auto 0;
+  padding:32px 25px;
+  max-width:520px;
+  background:#fff8f1;
+  border:1px solid #f0dfd4;
+  box-shadow:0 12px 35px #a17c6e12;
+  text-align:left;
+}
+
+.letter-paper h3 {
+  font-family:'Caveat',cursive;
+  font-size:31px;
+  color:var(--pink-dark);
+  margin-bottom:20px;
+}
+
+.letter-paper p {
+  font-size:14px;
+  line-height:2;
+  color:#78645e;
+  margin-bottom:15px;
+}
+
+.signature {
+  font-family:'Caveat',cursive;
+  font-size:27px;
+  color:var(--pink-dark);
+  text-align:right;
+  margin-top:20px;
+}
+
+/* FAVORITES */
+
+.little-section {
+  text-align:center;
+  background:#f8f4f0;
+}
+
+.little-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:13px;
+  margin-top:30px;
+}
+
+.little-card {
+  background:white;
+  border-radius:16px;
+  padding:22px 12px;
+  box-shadow:0 5px 20px #a17c6e0b;
+}
+
+.little-card .emoji {
+  font-size:31px;
+  display:block;
+  margin-bottom:10px;
+}
+
+.little-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:17px;
+  font-weight:400;
+  margin-bottom:7px;
+}
+
+.little-card p {
+  font-size:12px;
+  line-height:1.7;
+  color:#98827a;
+}
+
+/* MUSIC PLAYER */
+
+.music-section {
+  text-align:center;
+  background:#fceef1;
+}
+
+.romantic-player {
+  max-width:430px;
+  margin:30px auto;
+  padding:22px;
+  background:#fffaf8;
+  border:1px solid #f0dfe0;
+  border-radius:25px;
+  box-shadow:0 15px 35px #b98c921c;
+  text-align:left;
+}
+
+.player-heading {
+  display:flex;
+  justify-content:space-between;
+  color:#b47c8b;
+  font-size:10px;
+  letter-spacing:2px;
+  margin-bottom:22px;
+}
+
+.player-art {
+  width:190px;
+  height:190px;
+  margin:auto;
+  border-radius:22px;
+  background:linear-gradient(145deg,#f5d9df,#ead8cc);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:80px;
+}
+
+.player-info {
+  text-align:center;
+  margin:22px 0;
+}
+
+.player-info h3 {
+  font-family:'Playfair Display',serif;
+  font-size:21px;
+  font-weight:400;
+  color:#654d4b;
+}
+
+.player-info p {
+  color:#a68a87;
+  font-size:12px;
+  margin-top:7px;
+}
+
+.progress-area { margin:20px 0; }
+
+.progress-bar {
+  width:100%;
+  accent-color:#bd8193;
+  cursor:pointer;
+}
+
+.time-labels {
+  display:flex;
+  justify-content:space-between;
+  color:#a68a87;
+  font-size:10px;
+  margin-top:5px;
+}
+
+.player-controls {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:30px;
+  margin:20px 0;
+}
+
+.control-btn {
+  border:0;
+  background:transparent;
+  color:#946a77;
+  font-size:23px;
+}
+
+.play-main {
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  border:0;
+  background:#bd8193;
+  color:white;
+  font-size:21px;
+}
+
+.playlist-heading {
+  margin:25px 0 12px;
+  color:#b47c8b;
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+.track-item {
+  width:100%;
+  border:0;
+  background:transparent;
+  display:flex;
+  align-items:center;
+  text-align:left;
+  gap:12px;
+  padding:12px 8px;
+  border-bottom:1px solid #f2e8e5;
+  color:#735b57;
+  border-radius:8px;
+}
+
+.track-item.active { background:#f8e9ec; }
+
+.track-number {
+  color:#bc8494;
+  font-size:12px;
+  width:20px;
+}
+
+.track-details { flex:1; }
+
+.track-details strong {
+  display:block;
+  font-size:13px;
+  font-weight:500;
+}
+
+.track-details small {
+  display:block;
+  color:#a68a87;
+  font-size:11px;
+  margin-top:4px;
+}
+
+.track-heart { color:#c78d9d; }
+
+.player-status {
+  text-align:center;
+  font-size:11px;
+  color:#ad8990;
+  margin-top:14px;
+}
+
+/* VOICE MESSAGE */
+
+.voice-section {
+  text-align:center;
+  background:#fff3f2;
+}
+
+.voice-card {
+  max-width:420px;
+  margin:30px auto;
+  padding:35px 22px;
+  border-radius:24px;
+  background:#fffaf8;
+  box-shadow:0 12px 30px #b98c921c;
+}
+
+.voice-icon {
+  font-size:55px;
+  margin-bottom:15px;
+}
+
+.voice-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+  font-weight:400;
+  color:#71534e;
+}
+
+.voice-card p {
+  font-size:12px;
+  color:#a68a87;
+  margin:12px 0 20px;
+}
+
+.voice-button {
+  background:#bd8193;
+  color:white;
+  border:0;
+  border-radius:30px;
+  padding:15px 25px;
+  font-size:13px;
+}
+
+.voice-ending {
+  font-family:'Caveat',cursive;
+  font-size:28px;
+  color:#c77f98;
+}
+
+/* FINAL */
+
+.final-section {
+  text-align:center;
+  background:#fffaf7;
+  padding:95px 20px;
+}
+
+.final-section h2 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(33px,8vw,48px);
+  font-weight:400;
+  margin:20px 0;
+}
+
+.final-section h2 span {
+  color:var(--pink-dark);
+  font-style:italic;
+}
+
+.final-section p {
+  font-size:14px;
+  color:#917b74;
+  line-height:2;
+}
+
+.final-heart {
+  font-size:45px;
+  margin:25px;
+  animation:heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  50% { transform:scale(1.15); }
+}
+
+footer {
+  text-align:center;
+  padding:25px;
+  font-size:11px;
+  color:#b0928d;
+  background:#fff3f1;
+}
+
+/* FLOATING DECORATIONS */
+
+.floating {
+  position:fixed;
+  top:-30px;
+  pointer-events:none;
+  z-index:20;
+  animation:fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform:translateY(110vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+@media(max-width:480px) {
+  section { padding:70px 19px; }
+  .gift-stage { height:270px; }
+  .little-grid { gap:10px; }
+  .letter-paper { padding:28px 21px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *:before, *:after {
+    animation:none !important;
+    scroll-behavior:auto !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">DECEMBER 2026 · MADE WITH LOVE</p>
+    <span class="hero-rose">🌷</span>
+    <h1>A Little<br>Christmas for<br><span>Cassie</span></h1>
+    <p class="hero-sub">For the girl who makes my world softer ♡</p>
+    <button class="primary-btn" onclick="goTo('gift')">
+      A little surprise for you ↓
+    </button>
+  </div>
+</section>
+
+<!-- GIFT -->
+
+<section class="gift-section" id="gift">
+  <div class="container">
+    <p class="eyebrow">A SPECIAL PRESENT</p>
+    <h2 class="section-title">Something for you ♡</h2>
+    <p class="section-description">
+      I couldn't give you all the flowers in the world,
+      so I made you a little garden instead.
+    </p>
+
+    <div class="gift-stage" id="giftStage">
+      <div class="gift-roses">
+        <span>🌹</span><span>🌹</span>
+        <span>🌹</span><span>🌹</span>
+        <span>🌹</span><span>🌹</span>
+        <span>🌹</span><span>🌹</span>
+      </div>
+      <div class="gift-box"></div>
+      <div class="gift-lid"></div>
+      <div class="gift-bow">🎀</div>
+    </div>
+
+    <p class="gift-hint" id="giftHint">A gift made especially for you...</p>
+    <button class="primary-btn" id="giftButton" onclick="openGift()">
+      Open your gift 🎁
+    </button>
+  </div>
+</section>
+
+<!-- STORY -->
+
+<section class="story-section" id="story">
+  <div class="container">
+    <p class="eyebrow">OUR LITTLE UNIVERSE</p>
+    <h2 class="section-title">It started with you.</h2>
+    <p class="section-description">
+      Some dates become special because of the people
+      who make them unforgettable.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-date">MARCH 21, 2026</div>
+        <h3>The day we met ♡</h3>
+        <p>Our first interaction. I didn't know then how much you would eventually mean to me.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">MARCH 31, 2026 · 10:37 PM</div>
+        <h3>"Renz, I can't breathe."</h3>
+        <p>A sentence I'll never forget. One of those little memories that became part of our story.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">APRIL 16, 2026</div>
+        <h3>"Mahal kita, Renz."</h3>
+        <p>Three words that made my heart feel something I'll always treasure.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">DECEMBER 2026</div>
+        <h3>Our Christmas ♡</h3>
+        <p>Another chapter, another memory, and another reason to be thankful that I met you.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LETTER -->
+
+<section class="letter-section" id="letter">
+  <div class="container">
+    <p class="eyebrow">A LETTER FROM MY HEART</p>
+    <h2 class="section-title">To my Dragon...</h2>
+    <p class="section-description">Something I've always wanted you to know.</p>
+
+    <div class="letter-paper">
+      <h3>My precious Cassie,</h3>
+
+      <p>Merry Christmas, adi ko! ❤️</p>
+
+      <p>I don't know how to give you everything you deserve, but I want you to know how grateful I am that you became part of my life.</p>
+
+      <p>From our first interaction on March 21, 2026, to all the little conversations and memories we've shared, you've become someone I never want to take for granted.</p>
+
+      <p>I love your pagiging maldita, your pagiging suplada, your pagiging maarte, and even those little things that sometimes make you my favorite Dragon. Haha.</p>
+
+      <p>I want to be someone you can spend your quiet moments with, someone who listens, someone who understands when you need space, and someone who stays beside you even on difficult days.</p>
+
+      <p>I may not always get everything right, but I'll keep learning how to love you better.</p>
+
+      <p>I want to make you feel appreciated, protected, understood, and loved.</p>
+
+      <p>You don't have to be anything else to be loved by me. I love you just as you are.</p>
+
+      <p>Thank you for being you, Cassie. Thank you for being my favorite Dragon.</p>
+
+      <div class="signature">Always yours,<br>Renzo ♡</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAVORITES -->
+
+<section class="little-section" id="favorites">
+  <div class="container">
+    <p class="eyebrow">THINGS THAT MAKE YOU, YOU</p>
+    <h2 class="section-title">My favorite details ♡</h2>
+    <p class="section-description">Little things I remember about my favorite person.</p>
+
+    <div class="little-grid">
+
+      <div class="little-card">
+        <span class="emoji">🌹</span>
+        <h3>Flowers</h3>
+        <p>Because you love roses, here's a garden for you.</p>
+      </div>
+
+      <div class="little-card">
+        <span class="emoji">🥭</span>
+        <h3>Mangoes</h3>
+        <p>Every kind of mango. I know how much you love them!</p>
+      </div>
+
+      <div class="little-card">
+        <span class="emoji">☕</span>
+        <h3>Black Coffee</h3>
+        <p>Your kind of drink, simple and classic.</p>
+      </div>
+
+      <div class="little-card">
+        <span class="emoji">🐱</span>
+        <h3>Furry Friends</h3>
+        <p>Your love for cats and dogs makes me smile.</p>
+      </div>
+
+      <div class="little-card">
+        <span class="emoji">🥊</span>
+        <h3>Strong Girl</h3>
+        <p>Gym, boxing, and the determination I admire.</p>
+      </div>
+
+      <div class="little-card">
+        <span class="emoji">📖</span>
+        <h3>Little World</h3>
+        <p>Books, cooking, and all the things you enjoy.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MUSIC PLAYER -->
+
+<section class="music-section" id="music">
+  <div class="container">
+    <p class="eyebrow">A LITTLE MUSIC FOR YOU</p>
+    <h2 class="section-title">Our little playlist ♡</h2>
+    <p class="section-description">Every song reminds me of something special.</p>
+
+    <div class="romantic-player">
+
+      <div class="player-heading">
+        <span>NOW PLAYING</span>
+        <span>♡ FOR CASSIE</span>
+      </div>
+
+      <div class="player-art">🌷</div>
+
+      <div class="player-info">
+        <h3 id="trackTitle">Can't Help Falling in Love</h3>
+        <p id="trackArtist">A song for Cassie ♡</p>
+      </div>
+
+      <audio id="loveSong" preload="metadata"></audio>
+
+      <div class="progress-area">
+        <input class="progress-bar" type="range"
+          id="progress" min="0" max="100" value="0" step="0.1">
+        <div class="time-labels">
+          <span id="currentTime">0:00</span>
+          <span id="duration">0:00</span>
+        </div>
+      </div>
+
+      <div class="player-controls">
+        <button class="control-btn" onclick="previousTrack()">⏮</button>
+        <button class="play-main" id="playButton" onclick="toggleMusic()">▶</button>
+        <button class="control-btn" onclick="nextTrack()">⏭</button>
+      </div>
+
+      <p class="player-status" id="playerStatus">A little melody, just for you ♡</p>
+
+      <div class="playlist-heading">YOUR SONGS ♡</div>
+      <div id="trackList"></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PERSONAL VOICE RECORDING -->
+
+<section class="voice-section" id="voice">
+  <div class="container">
+    <p class="eyebrow">A MESSAGE FROM MY HEART</p>
+
+    <h2 class="section-title">
+      Para sa pinaka-mahalagang<br>tao sa buhay ko ♡
+    </h2>
+
+    <p class="section-description">
+      There are things that are better heard than read.
+      So this time, let me speak directly to your heart.
+    </p>
+
+    <div class="voice-card">
+      <div class="voice-icon">🎙️</div>
+      <h3>A little message for you, Cassie.</h3>
+      <p>From my heart, with love. ♡</p>
+
+      <audio id="voiceRecording" preload="none">
+        <source src="./para-kay-cassie.mp3" type="audio/mpeg">
+      </audio>
+
+      <button class="voice-button" id="voiceButton" onclick="playVoice()">
+        ▶ Listen to my voice
+      </button>
+
+      <p id="voiceStatus">Only for you, my Dragon. ❤️</p>
+    </div>
+
+    <p class="voice-ending">I love you, Cassie. ♡</p>
+  </div>
+</section>
+
+<!-- FINAL MESSAGE -->
+
+<section class="final-section">
+  <div class="container">
+    <p class="eyebrow">ONE LAST THING</p>
+    <div class="final-heart">❤️</div>
+
+    <h2>Merry Christmas,<br><span>my Dragon.</span></h2>
+
+    <p>Renzo will always be grateful for the day your paths crossed.</p>
+    <br>
+    <p>I'll keep choosing you, appreciating you, and making memories with you.</p>
+    <br>
+    <p style="font-family:'Caveat';font-size:25px;color:#c77f98">
+      You are my favorite Christmas gift. ♡
+    </p>
+    <br>
+    <p>December 2026 · Made with love by Renzo</p>
+  </div>
+</section>
+
+<footer>
+  A little piece of my heart, made just for you. ♡
+</footer>
+
+<script>
+
+// NAVIGATION
+
+function goTo(id) {
+  document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+
+// GIFT ANIMATION
+
+let giftOpened = false;
+
+function openGift() {
+  if (giftOpened) return;
+  giftOpened = true;
+
+  document.getElementById("giftStage").classList.add("gift-open");
+  document.getElementById("giftHint").textContent =
+    "A garden of roses, just for you 🌹";
+
+  document.getElementById("giftButton").textContent =
+    "Your flowers have bloomed! ♡";
+
+  document.getElementById("giftButton").disabled = true;
+
+  for (let i=0; i<18; i++) {
+    setTimeout(createPetal,i*150);
+  }
+}
+
+// MUSIC PLAYLIST
+
+const songs = [
+  {title:"Can't Help Falling in Love",artist:"For Cassie",file:"cant-help-falling-in-love.mp3"},
+  {title:"Love Story Ko",artist:"Gloc-9",file:"love-story-ko.mp3"},
+  {title:"Simpleng Tao",artist:"Gloc-9",file:"simpleng-tao.mp3"},
+  {title:"What I Am",artist:"Our playlist",file:"what-i-am.mp3"},
+  {title:"Exchange of Hearts",artist:"Our playlist",file:"exchange-of-hearts.mp3"},
+  {title:"Your Love",artist:"Michael Pangilinan",file:"your-love.mp3"},
+  {title:"Oceans",artist:"Worship",file:"oceans.mp3"},
+  {title:"Still",artist:"Worship",file:"still.mp3"},
+  {title:"Lilim",artist:"Worship",file:"lilim.mp3"},
+  {title:"Kadakilaan",artist:"Worship",file:"kadakilaan.mp3"},
+  {title:"Through It All",artist:"Worship",file:"through-it-all.mp3"}
+];
+
+const audio = document.getElementById("loveSong");
+const progress = document.getElementById("progress");
+
+let currentTrack = 0;
+
+function formatTime(seconds) {
+  if (!Number.isFinite(seconds)) return "0:00";
+  const min = Math.floor(seconds/60);
+  const sec = Math.floor(seconds%60);
+  return min+":"+String(sec).padStart(2,"0");
+}
+
+function renderPlaylist() {
+  const list = document.getElementById("trackList");
+  list.innerHTML = "";
+
+  songs.forEach((song,index) => {
+    const button = document.createElement("button");
+
+    button.className =
+      "track-item"+(index===currentTrack?" active":"");
+
+    button.innerHTML = `
+      <span class="track-number">
+        ${String(index+1).padStart(2,"0")}
+      </span>
+      <span class="track-details">
+        <strong></strong>
+        <small></small>
+      </span>
+      <span class="track-heart">♡</span>
+    `;
+
+    button.querySelector("strong").textContent = song.title;
+    button.querySelector("small").textContent = song.artist;
+
+    button.onclick = () => loadTrack(index,true);
+    list.appendChild(button);
+  });
+}
+
+function loadTrack(index,autoplay=false) {
+  currentTrack = index;
+  const song = songs[currentTrack];
+
+  audio.pause();
+  audio.src = "./"+song.file;
+  audio.load();
+
+  document.getElementById("trackTitle").textContent = song.title;
+  document.getElementById("trackArtist").textContent = song.artist;
+  document.getElementById("playButton").textContent = "▶";
+  document.getElementById("playerStatus").textContent =
+    "Selected: "+song.title+" ♡";
+
+  progress.value = 0;
+  document.getElementById("currentTime").textContent = "0:00";
+  document.getElementById("duration").textContent = "0:00";
+
+  renderPlaylist();
+
+  if (autoplay) playSong();
+}
+
+async function playSong() {
+  try {
+    await audio.play();
+
+    document.getElementById("playButton").textContent = "Ⅱ";
+    document.getElementById("playerStatus").textContent =
+      "Now playing ♡";
+
+  } catch(error) {
+    document.getElementById("playButton").textContent = "▶";
+    document.getElementById("playerStatus").textContent =
+      "Unable to play. Check the MP3 filename.";
+  }
+}
+
+function toggleMusic() {
+  if (audio.paused) {
+    playSong();
+  } else {
+    audio.pause();
+    document.getElementById("playButton").textContent = "▶";
+    document.getElementById("playerStatus").textContent = "Paused ♡";
+  }
+}
+
+function nextTrack() {
+  loadTrack((currentTrack+1)%songs.length,true);
+}
+
+function previousTrack() {
+  if (audio.currentTime>3) {
+    audio.currentTime=0;
+  } else {
+    loadTrack((currentTrack-1+songs.length)%songs.length,true);
+  }
+}
+
+audio.addEventListener("loadedmetadata",() => {
+  document.getElementById("duration").textContent =
+    formatTime(audio.duration);
+});
+
+audio.addEventListener("timeupdate",() => {
+  if (!Number.isFinite(audio.duration)) return;
+
+  progress.value=(audio.currentTime/audio.duration)*100;
+
+  document.getElementById("currentTime").textContent =
+    formatTime(audio.currentTime);
+});
+
+progress.addEventListener("input",() => {
+  if (Number.isFinite(audio.duration)) {
+    audio.currentTime=(progress.value/100)*audio.duration;
+  }
+});
+
+audio.addEventListener("ended",nextTrack);
+
+audio.addEventListener("error",() => {
+  document.getElementById("playerStatus").textContent =
+    "File not found. Check the MP3 filename.";
+});
+
+loadTrack(0);
+
+// VOICE RECORDING
+
+const voice = document.getElementById("voiceRecording");
+
+function playVoice() {
+  const button = document.getElementById("voiceButton");
+  const status = document.getElementById("voiceStatus");
+
+  if (voice.paused) {
+    voice.play().then(() => {
+      button.textContent = "Ⅱ Pause my message";
+      status.textContent = "Listen closely, my love. ♡";
+    }).catch(() => {
+      status.textContent = "Please check the voice recording file.";
+    });
+  } else {
+    voice.pause();
+    button.textContent = "▶ Listen to my voice";
+    status.textContent = "Paused ♡";
+  }
+}
+
+voice.addEventListener("ended",() => {
+  document.getElementById("voiceButton").textContent =
+    "▶ Listen to my voice";
+  document.getElementById("voiceStatus").textContent =
+    "I hope you felt every word. ❤️";
+});
+
+// FLOATING DECORATIONS
+
+function createPetal() {
+  const petal = document.createElement("div");
+  petal.className = "floating";
+
+  const decorations = ["🌸","♡","❄","✿"];
+
+  petal.textContent =
+    decorations[Math.floor(Math.random()*decorations.length)];
+
+  petal.style.left = Math.random()*100+"vw";
+  petal.style.fontSize = (Math.random()*13+10)+"px";
+  petal.style.opacity = Math.random()*.5+.3;
+  petal.style.animationDuration = (Math.random()*6+6)+"s";
+
+  document.body.appendChild(petal);
+
+  setTimeout(() => petal.remove(),13000);
+}
+
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  setInterval(createPetal,1100);
+}
+
+</script>
+
+</body>
+</html>
